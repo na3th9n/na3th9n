@@ -24,13 +24,7 @@ This project was created to help me understand visually what an agent is doing w
 
 ### In-progress
 
-#### C (Nov 2026)
-I want to learn and understand computers. I will be following [Beej's Guide to C Programming](https://beej.us/guide/bgc/html/split/index.html) to do so. No AI usage will be allowed so I will be forced to learn.
-
-#### Workout Tracker (Oct 2026)
-
-I love using [HEVY](https://hevy.com/) which is an app that helps me track my workouts with a social media aspect to it. However, there is a paywall for how much data they'll display for you which is 3 months and I've been using the app for more than a year. Their public API is also blocked by the paywall.
-
-However, they do let you export all your data as a CSV. Therefore, the purpose of this project is to to have a CSV parser that will save all my workout data within a database, and have a full-stack app that will let me track and visualize my gym progress. The larger objective is to then replace Hevy with my own created app. 
-
-I am using this project to remove the rust I have on fullstack development and to learn more, so **none of the code is AI generated or assisted!!**. I believe using AI tooling is great and it is what I use on my other projects. However, I do believe it is also beneficial to code manually for the sake of learning.
+- **[Job Hunt Copilot](https://github.com/na3th9n/job-hunt-copilot) (Dec 2026):** A web app that finds and scores job leads, tracks applications and drafts outreach, while you stay in control of sending.
+- **[C](https://github.com/na3th9n/c) (Nov 2026):** Learning how computers work by following [Beej's Guide to C Programming](https://beej.us/guide/bgc/html/split/index.html), with no AI help allowed.
+- **[Workout Tracker](https://github.com/na3th9n/workout-tracker) (Oct 2026):** A hand-coded, no-AI full-stack app that imports my exported [HEVY](https://hevy.com/) data so I can see my full gym history without the paywall.
+- **[Advent of Code 2026](https://github.com/na3th9n/aoc2026) (Dec 2026):** Working through this year's Advent of Code puzzles.
