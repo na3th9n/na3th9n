@@ -19,6 +19,8 @@ Full-stack software engineer and University of Waterloo Engineering grad (June 2
 | Project | What it is |
 | --- | --- |
 | [Job Hunt Copilot](https://github.com/na3th9n/job-hunt-copilot) | A web app that finds and scores job leads, tracks applications and drafts outreach, while you stay in control of sending. |
+| [Fathom](https://github.com/na3th9n/fathom) | A learn-the-map game on an old pirate sea chart, where you find oceans, rivers, cities and more by tapping them. |
+| [Text Claude](https://github.com/na3th9n/text-claude) | An AI agent I can text over iMessage, built so I can swap the Claude API for a self-hosted model later. |
 | [C](https://github.com/na3th9n/c) | Learning how computers work by following [Beej's Guide to C Programming](https://beej.us/guide/bgc/html/split/index.html), with no AI help allowed. |
 | [Workout Tracker](https://github.com/na3th9n/workout-tracker) | A hand-coded, no-AI full-stack app that imports my exported [HEVY](https://hevy.com/) data so I can see my full gym history without the paywall. |
 | [Advent of Code 2026](https://github.com/na3th9n/aoc2026) | Working through this year's Advent of Code puzzles. |
