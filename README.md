@@ -18,6 +18,7 @@ Full-stack software engineer and University of Waterloo Engineering grad (June 2
 
 | Project | What it is |
 | --- | --- |
+| [Guitar Live](https://github.com/na3th9n/Claude-guitar-live) | A local guitar coach for beginners, being built to watch my fretting hand, listen to the notes and tell me what to fix. |
 | [Job Hunt Copilot](https://github.com/na3th9n/job-hunt-copilot) | A web app that finds and scores job leads, tracks applications and drafts outreach, while you stay in control of sending. |
 | [Fathom](https://github.com/na3th9n/fathom) | A learn-the-map game on an old pirate sea chart, where you find oceans, rivers, cities and more by tapping them. |
 | [Text Claude](https://github.com/na3th9n/text-claude) | An AI agent I can text over iMessage, built so I can swap the Claude API for a self-hosted model later. |
