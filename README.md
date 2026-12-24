@@ -5,7 +5,7 @@ Full-stack software engineer and University of Waterloo Engineering grad (June 2
 🔎 **Looking for 2027 New Grad SWE roles.**
 
 <p align="left">
-  <a href="https://nx-personal-website-owhj.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://nathanxie.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/nathanxie/"><img src="https://img.shields.io/badge/LinkedIn-nathanxie-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:na3than.xie@gmail.com"><img src="https://img.shields.io/badge/Email-na3than.xie%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
